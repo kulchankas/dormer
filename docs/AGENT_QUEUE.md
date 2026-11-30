@@ -59,6 +59,35 @@ Completed items moved here by the night agent (newest date first).
 
 Newest report at the top. The agent adds one block per run.
 
+## Nightly report — 2026-11-30
+
+**Branch(es) / PR(s):** `cursor/nightly-agent-queue-run-bfb3` → main
+
+### Summary
+
+No tasks in queue. The Draft section had no dated `## Draft — YYYY-MM-DD` bullets (cleared after the 2026-07-04 run). No implementation work tonight.
+
+### Completed
+
+- Nothing — empty draft.
+
+### Issues / blockers
+
+- None.
+
+### Deferred
+
+- None (add new bullets under `## Draft — YYYY-MM-DD` when you have work for the next run).
+
+### Ideas for later
+
+- See open items from prior nightly reports (ÖJAB scraper, hero `moveIn` filtering, availability emails, merge pending PRs).
+
+### Manual tasks for you
+
+- [ ] Drop tomorrow’s tasks into a new `## Draft — YYYY-MM-DD` section when ready.
+- [ ] Merge open nightly PRs when happy with preview deploys (see [`docs/MANUAL_TASKS.md`](./MANUAL_TASKS.md) for seeds and ops).
+
 ## Nightly report — 2026-07-04
 
 **Branch(es) / PR(s):** `cursor/dormra-nightly-agent-queue-222d` → main
