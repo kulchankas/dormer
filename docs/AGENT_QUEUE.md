@@ -59,6 +59,32 @@ Completed items moved here by the night agent (newest date first).
 
 Newest report at the top. The agent adds one block per run.
 
+## Nightly report — 2026-12-11
+
+**Branch(es) / PR(s):** `cursor/nightly-agent-queue-2026-12-11-fc38` → main
+
+### Summary
+
+No tasks in queue. The **Draft** section has no dated bullets (last cleared 2026-07-04 after the previous feature batch). No code changes tonight.
+
+### Completed
+
+- Nightly report only (this commit).
+
+### Issues / blockers
+
+- None.
+
+### Ideas for later
+
+- Add fresh bullets under `## Draft — YYYY-MM-DD` when you have daytime tasks for the night agent.
+- See prior reports for backlog ideas (ÖJAB scraper, saved-dorm availability emails, hero move-in filtering).
+
+### Manual tasks for you
+
+- [ ] Merge stacked empty-queue report PRs if you want them on `main` (e.g. #154–#155); otherwise this PR supersedes adding tonight’s date once merged.
+- [ ] Apply pending Supabase seeds from 2026-07-03/04 work if not done yet — see [`docs/MANUAL_TASKS.md`](./MANUAL_TASKS.md).
+
 ## Nightly report — 2026-07-04
 
 **Branch(es) / PR(s):** `cursor/dormra-nightly-agent-queue-222d` → main
